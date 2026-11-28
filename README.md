@@ -38,7 +38,7 @@ The 2026 season brings **all-new technical regulations** and a **fresh grid of 2
 | R19 | 🇲🇽 Mexico City GP | Mexico City | Nov 1, 2026 |✅ Hamilton P1 1:16.514|🥇Hamilton ❌|Hamilton / Russell / Leclerc ✅❌❌|🥇Verstappen /🥈Hamilton /🥉Antonelli|
 | R20 | 🇧🇷 Brazilian GP | São Paulo | Nov 8, 2026 |✅ Norris P1 1:27.47- |🥇Russell ❌|Russell / Norris / Antonelli ❌✅❌ |🥇Norris / 🥈Verstappen /🥉 Hadjar |
 | R21 | 🇺🇸 Las Vegas GP | Las Vegas | Nov 21, 2026 |✅ Verstappen P1 1:34.151|🥇 Antonelli|Antonelli / Verstappen / Russell ❌✅❌|🥇Verstappen /🥈Norris /🥉Piastri|
-| R22 | 🇶🇦 Qatar GP | Lusail | Nov 29, 2026 | — | — | — | — |
+| R22 | 🇶🇦 Qatar GP | Lusail | Nov 29, 2026 |✅ Russell P1 1:21.695|🥇 Russell ⏳|Russell / Antonelli / Norris ⏳|TBD|
 | R23 | 🇦🇪 Abu Dhabi GP | Yas Island | Dec 6, 2026 | — | — | — | — |
 
 - Subject to FIA circuit homologation
@@ -354,8 +354,8 @@ George Russell won the Sprint Race ahead of the field — first Sprint win of 20
 | 10 | Pierre Gasly | Alpine | +1 Lap |
 
 **Model Accuracy — Round 2:**
-- 🥇 Winner correct: ❌ NO — predicted Russell, Antonelli won
-- 🥈 P2 correct: ❌ NO — predicted Leclerc, Russell took P2
+- 🥇 Winner correct: ❌ NO — predicted Russell; Antonelli won
+- 🥈 P2 correct: ❌ NO — predicted Leclerc; Russell took P2
 - 🥉 P3 correct: ✅ YES — Hamilton (predicted P3, finished P3)
 - 🔴 Ferrari on podium: ✅ YES — human instinct confirmed!
 - 📊 Overall: Winner + Ferrari podium both correct ✅
@@ -1801,6 +1801,65 @@ Race Date: July 5, 2026-Silverstone Circuit
 - ✅ **Podium drivers identified:** 1/3 (Predicted Antonelli, Verstappen, Russell; actual podium was Verstappen, Norris, Piastri)
 - 🔴 **Piastri P3 from P17 on the grid** was the biggest surprise, while **Russell threw away a podium fight** by hitting the barriers at Turn 5 on Lap 49
 --- 
+## 🗓️ Round 22 — 🇶🇦 Qatar Grand Prix
+ 
+**Race Date: November 29, 2026 — Lusail International Circuit**
+ 
+### 🌡️ Weather
+| Session | Date | Temp | Conditions | Rain | Wind | Humidity |
+|---------|------|------|------------|------|------|----------|
+| FP1 + FP2 | Nov 27 | 29°C | ☀️ Sunny | 0% | 24 km/h | 70% |
+| FP3 + Qualifying | Nov 28 | 29°C | ☀️ Sunny | 0% | 19 km/h | 65% |
+| Race | Nov 29 | 27°C | ☀️ Sunny | 0% | 13 km/h | 63% |
+ 
+> ☀️ Dry all weekend, so the wet bonus has no effect. The race is 2°C cooler than qualifying.
+ 
+### 🕐 GP Qualifying Results
+🌟 *Russell takes pole, with Antonelli 0.128s behind for a Mercedes front row*
+ 
+| Pos | Driver | Team | Time / Gap |
+|-----|--------|------|-----------|
+| P1 | George Russell 🌟 | Mercedes | 1:21.695 |
+| P2 | Kimi Antonelli | Mercedes | +0.128s |
+| P3 | Lando Norris | McLaren | +0.480s |
+| P4 | Oscar Piastri | McLaren | +0.550s |
+| P5 | Isack Hadjar | Red Bull Ford | +0.596s |
+| P6 | Max Verstappen | Red Bull Ford | +0.637s |
+| P7 | Charles Leclerc | Ferrari | +1.260s |
+| P8 | Arvid Lindblad | Racing Bulls | +1.337s |
+| P9 | Lewis Hamilton | Ferrari | +1.413s |
+| P10 | Liam Lawson | Racing Bulls | +1.439s |
+ 
+### ⚠️ Grid Penalties
+ 
+| Driver | Team | Penalty | Reason |
+|--------|------|---------|--------|
+| Sergio Pérez | Cadillac | 5 places (next race he takes part in) | Causing a collision with Rafael Câmara at Turn 14 |
+ 
+> Pérez was not in the top 10, so the model has no qualifying time for him and he is **not in the prediction**. No other penalty is logged for Qatar.
+ 
+### 🤖 Model Prediction
+*Normal weekend (no Sprint). No grid-position penalty, no rookie penalty. Gradient Boosting + XGBoost average.*
+ 
+| | Driver | Team | Pred Lap (s) |
+|--|--------|------|-------------|
+| 🥇 | George Russell | Mercedes | 87.456 |
+| 🥈 | Kimi Antonelli | Mercedes | 87.457 |
+| 🥉 | Lando Norris | McLaren | 87.958 |
+| P4 | Oscar Piastri | McLaren | 88.032 |
+| P5 | Isack Hadjar | Red Bull Ford | 88.091 |
+| P6 | Max Verstappen | Red Bull Ford | 88.135 |
+| P7 | Charles Leclerc | Ferrari | 88.802 |
+| P8 | Arvid Lindblad | Racing Bulls | 88.904 |
+| P9 | Lewis Hamilton | Ferrari | 88.928 |
+| P10 | Liam Lawson | Racing Bulls | 89.011 |
+ 
+> 🔍 Model MAE: 0.085s (Gradient Boosting 0.072s, XGBoost 0.107s). The test set is only 2 drivers, so these numbers are noisy.
+> ⚠️ Russell and Antonelli are separated by only **0.001s**, so P1 vs P2 is effectively a tie. Treat the Mercedes 1-2 as the call and the order as a coin flip.
+ 
+### ✅ Actual Race Result
+*To be updated after the race on November 29, 2026*
+---
 ## 📝 Notes on 2026 Regulations
 
 ### 🆕 Mid-Season Regulation Update — Effective from Miami GP (Round 6)
