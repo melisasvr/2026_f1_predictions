@@ -38,7 +38,7 @@ The 2026 season brings **all-new technical regulations** and a **fresh grid of 2
 | R19 | 🇲🇽 Mexico City GP | Mexico City | Nov 1, 2026 |✅ Hamilton P1 1:16.514|🥇Hamilton ❌|Hamilton / Russell / Leclerc ✅❌❌|🥇Verstappen /🥈Hamilton /🥉Antonelli|
 | R20 | 🇧🇷 Brazilian GP | São Paulo | Nov 8, 2026 |✅ Norris P1 1:27.47- |🥇Russell ❌|Russell / Norris / Antonelli ❌✅❌ |🥇Norris / 🥈Verstappen /🥉 Hadjar |
 | R21 | 🇺🇸 Las Vegas GP | Las Vegas | Nov 21, 2026 |✅ Verstappen P1 1:34.151|🥇 Antonelli ❌|Antonelli / Verstappen / Russell ❌✅❌|🥇Verstappen /🥈Norris /🥉Piastri|
-| R22 | 🇶🇦 Qatar GP | Lusail | Nov 29, 2026 |✅ Russell P1 1:21.695|🥇 Russell ⏳|Russell / Antonelli / Norris ⏳|TBD|
+| R22 | 🇶🇦 Qatar GP | Lusail | Nov 29, 2026 |✅ Russell P1 1:21.695|🥇 Russell ❌|Russell / Antonelli / Norris ✅✅❌|🥇 Antonelli 🥈 Russell 🥉 Piastri|
 | R23 | 🇦🇪 Abu Dhabi GP | Yas Island | Dec 6, 2026 | — | — | — | — |
 
 - Subject to FIA circuit homologation
@@ -1858,7 +1858,26 @@ Race Date: July 5, 2026-Silverstone Circuit
 > ⚠️ Russell and Antonelli are separated by only **0.001s**, so P1 vs P2 is effectively a tie. Treat the Mercedes 1-2 as the call and the order as a coin flip.
  
 ### ✅ Actual Race Result
-*To be updated after the race on November 29, 2026*
+| Pos | Driver | Team | Gap | Predicted? |
+|-----|--------|------|-----|-----------|
+| 🥇 1 | Kimi Antonelli | Mercedes | LEADER | ⚠️ Predicted P2 |
+| 🥈 2 | George Russell | Mercedes | +31.476s | ⚠️ Predicted P1 |
+| 🥉 3 | Oscar Piastri | McLaren | +33.017s | ❌ Predicted P4 |
+| 4 | Max Verstappen | Red Bull Ford | +34.254s | ❌ Predicted P6 |
+| 5 | Lando Norris | McLaren | +39.131s | ❌ Predicted P3 |
+| 6 | Lewis Hamilton | Ferrari | +57.518s | ❌ Predicted P9 |
+| 7 | Charles Leclerc | Ferrari | +58.001s | ✅ Predicted P7 |
+| 8 | Isack Hadjar | Red Bull Ford | +59.323s | ❌ Predicted P5 |
+| 9 | Liam Lawson | Racing Bulls | +1 Lap | ❌ Predicted P10 |
+| 10 | Gabriel Bortoleto | Audi | +1 Lap | — Not modelled (not in the Q3 top 10) |
+
+**Model Accuracy — Round 22:**
+- 🥇 Winner: ❌ Predicted Russell — Antonelli won (the model had them 0.001s apart)
+- 📊 Exact podium positions: 2/3
+- ✅ Podium drivers identified: 2/3 (Antonelli and Russell). The Mercedes 1-2 was the call, with the order swapped.
+- Piastri took P3 (predicted P4) and Norris finished P5 (predicted P3), so the McLaren pair swapped places.
+- Leclerc P7 was the one exact position.
+- Lindblad finished outside the points and was predicted P8. 
 ---
 ## 📝 Notes on 2026 Regulations
 
