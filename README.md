@@ -39,7 +39,7 @@ The 2026 season brings **all-new technical regulations** and a **fresh grid of 2
 | R20 | 🇧🇷 Brazilian GP | São Paulo | Nov 8, 2026 |✅ Norris P1 1:27.47- |🥇Russell ❌|Russell / Norris / Antonelli ❌✅❌ |🥇Norris / 🥈Verstappen /🥉 Hadjar |
 | R21 | 🇺🇸 Las Vegas GP | Las Vegas | Nov 21, 2026 |✅ Verstappen P1 1:34.151|🥇 Antonelli ❌|Antonelli / Verstappen / Russell ❌✅❌|🥇Verstappen /🥈Norris /🥉Piastri|
 | R22 | 🇶🇦 Qatar GP | Lusail | Nov 29, 2026 |✅ Russell P1 1:21.695|🥇 Russell ❌|Russell / Antonelli / Norris ✅✅❌|🥇 Antonelli 🥈 Russell 🥉 Piastri|
-| R23 | 🇦🇪 Abu Dhabi GP | Yas Island | Dec 6, 2026 | — | — | — | — |
+| R23 | 🇦🇪 Abu Dhabi GP | Yas Island | Dec 6, 2026 |✅ Hadjar P1 1:23.956|🥇 Hadjar ⏳|Hadjar / Antonelli / Russell ⏳|⏳ Race Day|
 
 - Subject to FIA circuit homologation
 ```
@@ -1878,6 +1878,63 @@ Race Date: July 5, 2026-Silverstone Circuit
 - Piastri took P3 (predicted P4) and Norris finished P5 (predicted P3), so the McLaren pair swapped places.
 - Leclerc P7 was the one exact position.
 - Lindblad finished outside the points and was predicted P8. 
+
+---
+
+## 🗓️ Round 23 — 🇦🇪 Abu Dhabi Grand Prix (Season Finale)
+ 
+**Race Date: December 6, 2026 — Yas Marina Circuit**
+ 
+### 🌡️ Weather
+| Session | Date | Temp | Conditions | Rain | Wind | Humidity |
+|---------|------|------|------------|------|------|----------|
+| FP1 + FP2 | Dec 4 | 27°C | ⛅ Partly sunny | 20% | 24 km/h | 63% |
+| FP3 + Qualifying | Dec 5 | 27°C | ☀️ Sunny | 0% | 23 km/h | 64% |
+| Race | Dec 6 | 28°C | ☀️ Sunny | 0% | 16 km/h | 70% |
+ 
+> ☀️ Dry for qualifying and the race, so the wet bonus has no effect. The race is 1°C warmer than qualifying.
+ 
+### 🕐 GP Qualifying Results
+🌟 *Hadjar takes pole, with Antonelli 0.117s behind*
+ 
+| Pos | Driver | Team | Time / Gap |
+|-----|--------|------|-----------|
+| P1 | Isack Hadjar 🌟 | Red Bull Ford | 1:23.956 |
+| P2 | Kimi Antonelli | Mercedes | +0.117s |
+| P3 | George Russell | Mercedes | +0.204s |
+| P4 | Max Verstappen | Red Bull Ford | +0.208s |
+| P5 | Oscar Piastri | McLaren | +0.266s |
+| P6 | Lewis Hamilton | Ferrari | +0.269s |
+| P7 | Lando Norris | McLaren | +0.353s |
+| P8 | Charles Leclerc | Ferrari | +0.434s |
+| P9 | Arvid Lindblad | Racing Bulls | +1.010s |
+| P10 | Liam Lawson | Racing Bulls | +1.263s |
+ 
+### ⚠️ Grid Penalties
+- None logged for Abu Dhabi. 
+ 
+### 🤖 Model Prediction
+*Normal weekend (no Sprint). No grid-position penalty, no rookie penalty. Gradient Boosting + XGBoost average.*
+ 
+| | Driver | Team | Pred Lap (s) |
+|--|--------|------|-------------|
+| 🥇 | Isack Hadjar | Red Bull Ford | 89.874 |
+| 🥈 | Kimi Antonelli | Mercedes | 89.983 |
+| 🥉 | George Russell | Mercedes | 90.091 |
+| P4 | Max Verstappen | Red Bull Ford | 90.096 |
+| P5 | Oscar Piastri | McLaren | 90.148 |
+| P6 | Lewis Hamilton | Ferrari | 90.161 |
+| P7 | Lando Norris | McLaren | 90.241 |
+| P8 | Charles Leclerc | Ferrari | 90.337 |
+| P9 | Arvid Lindblad | Racing Bulls | 90.800 |
+| P10 | Liam Lawson | Racing Bulls | 91.241 |
+ 
+> 🔍 Model MAE: 0.094s (Gradient Boosting 0.182s, XGBoost 0.370s). The test set is only 2 drivers, so these numbers are noisy.
+> ⚠️ Russell (P3) and Verstappen (P4) are only **0.005s** apart, so that podium place is effectively a tie.
+ 
+### ✅ Actual Race Result
+*To be updated after the race on December 6, 2026*
+ 
 ---
 ## 📝 Notes on 2026 Regulations
 
